@@ -45,8 +45,6 @@ The main objective of this project is to understand number systems and learn how
 
 ## 👩‍💻 Author
 Ananya Malgara
-Created as a C Programming Project.
 
----
 
 **Thank you for visiting this project!**
