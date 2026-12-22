@@ -44,6 +44,7 @@ Number-System-Conversion/
 The main objective of this project is to understand number systems and learn how to perform conversions using C programming concepts such as functions, loops, conditional statements, arrays, and user input.
 
 ## 👩‍💻 Author
+Ananya Malgara
 Created as a C Programming Project.
 
 ---
